@@ -243,12 +243,12 @@
       }
     ],
     "tally": {
-      "comment": 6,
-      "commit": 53,
-      "create": 19,
-      "issue": 84,
-      "pr": 90,
-      "review": 31
+      "comment": 2,
+      "commit": 50,
+      "create": 17,
+      "issue": 7,
+      "pr": 8,
+      "review": 3
     }
   },
   "post": {
@@ -262,5 +262,5 @@
     "repos": 28,
     "stars": 5
   },
-  "updated": "2026-12-19"
+  "updated": "2026-12-20"
 }
